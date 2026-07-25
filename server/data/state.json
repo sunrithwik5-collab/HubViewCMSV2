@@ -1,0 +1,162 @@
+{
+  "tvState": {
+    "playing": true,
+    "muted": false,
+    "currentVideo": "/uploads/1782787376008_ad2.mp4",
+    "currentPlaylistId": "pl_1782815071606"
+  },
+  "emergency": {
+    "active": false,
+    "code": null,
+    "startTime": null,
+    "triggeredBy": null
+  },
+  "announcement": {
+    "active": false,
+    "title": "",
+    "content": "",
+    "type": ""
+  },
+  "media": [
+    {
+      "id": "video_1782787376257",
+      "filename": "1782787376008_ad2.mp4",
+      "originalName": "ad2.mp4",
+      "name": "ad2",
+      "size": 9333784,
+      "sizeFormatted": "8.9 MB",
+      "uploadedAt": "2026-06-30T02:42:56.257Z",
+      "url": "/uploads/1782787376008_ad2.mp4"
+    },
+    {
+      "id": "video_1782794168031",
+      "filename": "1782794167285_ad1.mp4",
+      "originalName": "ad1.mp4",
+      "name": "ad1",
+      "size": 17665460,
+      "sizeFormatted": "16.8 MB",
+      "uploadedAt": "2026-06-30T04:36:08.032Z",
+      "url": "/uploads/1782794167285_ad1.mp4"
+    },
+    {
+      "id": "video_1782814994302",
+      "filename": "1782814994292_2026-04-15_14-45-42.mp4",
+      "originalName": "2026-04-15 14-45-42.mp4",
+      "name": "2026-04-15 14-45-42",
+      "size": 385821,
+      "sizeFormatted": "376.8 KB",
+      "uploadedAt": "2026-06-30T10:23:14.302Z",
+      "url": "/uploads/1782814994292_2026-04-15_14-45-42.mp4"
+    },
+    {
+      "id": "video_1782815996952",
+      "filename": "1782815996944_2026-04-15_14-45-42.mp4",
+      "originalName": "2026-04-15 14-45-42.mp4",
+      "name": "2026-04-15 14-45-42",
+      "size": 385821,
+      "sizeFormatted": "376.8 KB",
+      "uploadedAt": "2026-06-30T10:39:56.952Z",
+      "url": "/uploads/1782815996944_2026-04-15_14-45-42.mp4"
+    },
+    {
+      "id": "video_1783747681995",
+      "filename": "1783747681985_2026-04-15_14-45-42.mp4",
+      "originalName": "2026-04-15 14-45-42.mp4",
+      "name": "2026-04-15 14-45-42",
+      "size": 385821,
+      "sizeFormatted": "376.8 KB",
+      "uploadedAt": "2026-07-11T05:28:01.995Z",
+      "url": "/uploads/1783747681985_2026-04-15_14-45-42.mp4"
+    },
+    {
+      "id": "video_1783753828822",
+      "filename": "1783753828768_Recording_2025-06-25_194616.mp4",
+      "originalName": "Recording 2025-06-25 194616.mp4",
+      "name": "Recording 2025-06-25 194616",
+      "size": 4456505,
+      "sizeFormatted": "4.3 MB",
+      "uploadedAt": "2026-07-11T07:10:28.822Z",
+      "url": "/uploads/1783753828768_Recording_2025-06-25_194616.mp4"
+    },
+    {
+      "id": "video_1784221246811",
+      "filename": "1784221246797_2026-04-15_14-47-27.mp4",
+      "originalName": "2026-04-15 14-47-27.mp4",
+      "name": "2026-04-15 14-47-27",
+      "size": 661307,
+      "sizeFormatted": "645.8 KB",
+      "uploadedAt": "2026-07-16T17:00:46.811Z",
+      "url": "/uploads/1784221246797_2026-04-15_14-47-27.mp4"
+    }
+  ],
+  "playlists": [
+    {
+      "id": "pl_1782803574303",
+      "name": "l",
+      "desc": "",
+      "tracks": [
+        {
+          "id": "track_1782803582703",
+          "mediaId": "video_1782787376257",
+          "name": "ad2",
+          "url": "/uploads/1782787376008_ad2.mp4",
+          "filename": "1782787376008_ad2.mp4"
+        },
+        {
+          "id": "track_1782803581486",
+          "mediaId": "video_1782787259693",
+          "name": "2026-04-15 14-47-27",
+          "url": "/uploads/1782787259670_2026-04-15_14-47-27.mp4",
+          "filename": "1782787259670_2026-04-15_14-47-27.mp4"
+        }
+      ],
+      "createdAt": "2026-06-30T07:12:54.303Z",
+      "active": false
+    },
+    {
+      "id": "pl_1782815071606",
+      "name": "4shospital",
+      "desc": "",
+      "tracks": [
+        {
+          "id": "track_1782815083648",
+          "mediaId": "video_1782794168031",
+          "name": "ad1",
+          "url": "/uploads/1782794167285_ad1.mp4",
+          "filename": "1782794167285_ad1.mp4"
+        },
+        {
+          "id": "track_1782815081790",
+          "mediaId": "video_1782787376257",
+          "name": "ad2",
+          "url": "/uploads/1782787376008_ad2.mp4",
+          "filename": "1782787376008_ad2.mp4"
+        },
+        {
+          "id": "track_1782815085239",
+          "mediaId": "video_1782803525102",
+          "name": "2026-04-15 14-47-55",
+          "url": "/uploads/1782803525087_2026-04-15_14-47-55.mp4",
+          "filename": "1782803525087_2026-04-15_14-47-55.mp4"
+        },
+        {
+          "id": "track_1782815086230",
+          "mediaId": "video_1782814994302",
+          "name": "2026-04-15 14-45-42",
+          "url": "/uploads/1782814994292_2026-04-15_14-45-42.mp4",
+          "filename": "1782814994292_2026-04-15_14-45-42.mp4"
+        }
+      ],
+      "createdAt": "2026-06-30T10:24:31.606Z",
+      "active": true
+    }
+  ],
+  "settings": {
+    "hospitalName": "4S Multi-Specialty Hospital",
+    "address": "12 Trichy Road, RS Puram, Coimbatore – 641 002, Tamil Nadu",
+    "phone": "+91 422 4567 800",
+    "emergency": "+91 422 4567 911",
+    "language": "en",
+    "timezone": "ist"
+  }
+}
