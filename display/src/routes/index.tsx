@@ -106,8 +106,14 @@ const playlistSound = useRef<HTMLAudioElement | null>(null);
     emergencySound.current = new Audio("/sounds/emergency.mp3");
 announcementSound.current = new Audio("/sounds/announcement.mp3");
 
-
+// Emergency should keep playing until cancelled
+emergencySound.current.loop = true;
+emergencySound.current.preload = "auto";
 emergencySound.current.volume = 1;
+
+// Announcement plays once
+announcementSound.current.loop = false;
+announcementSound.current.preload = "auto";
 announcementSound.current.volume = 0.7;
     const onSync = (data: any) => {
       if (data.tvState) setTvState(data.tvState);
